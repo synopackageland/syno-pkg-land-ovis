@@ -6,7 +6,7 @@
 schema: 2
 
 package: Ovis
-version: 0.5.4
+version: 0.5.13
 # The build resets to 1 with every upstream release (INFO <upstream>-0001).
 build: 1
 displayname: Ovis
@@ -38,7 +38,7 @@ install:
 
 # The runtime uses only the fixed package identity and selected NAS folder.
 compose:
-  sdk: 0.53.26
+  sdk: 0.53.72
   files: [compose.yaml]
   helpers:
     x86_64: helpers/x86_64
@@ -75,7 +75,7 @@ compose:
   network: {egress: internet}
 
 identity_gateway:
-  sdk: 0.53.26
+  sdk: 0.53.72
   # A DSM administrator signs in; the fixed token adapter then supplies Ovis's
   # own proxy credential (Authorization: Bearer <OVIS_TOKEN>), the sign-in
   # proxy setup upstream documents. The browser never receives the token, and
