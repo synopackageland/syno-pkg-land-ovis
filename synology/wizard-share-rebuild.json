@@ -74,7 +74,7 @@
       "npmRegistry": "https://registry.npmjs.org/",
       "sourceFiles": 77,
       "decodedFiles": 246,
-      "publicDependencyHits": 149,
+      "publicDependencyHits": 150,
       "baselineBridgeHits": 16,
       "unexplained": 0,
       "classifiedMatches": [
@@ -83,13 +83,27 @@
       ]
     },
     "nasInstalls": {
-      "status": "blocked",
-      "target": "DSM 7.4.1-90080, x86_64",
-      "plannedSmoke": "Upgrade only Ovis with the new SPK, keep existing data, verify startup and administrator Open",
-      "blocker": "The actual install request returned HOST_TIMEOUT during DSM connection preflight with a 300-second request budget, before the SPK upload. There is no pending CLI install operation. Both earlier read-only connection checks timed out",
-      "installStartOpen": "Not verified",
-      "legacyWizardOnHardware": "Not run",
-      "dryRun": "Verified the new x86_64 SPK plans a single upgrade of the stopped Ovis package"
+      "status": "passed",
+      "target": "DSM 7.3.2-86009, x86_64",
+      "artifact": "Ovis-0.5.13-0001-x86_64.spk",
+      "artifactSha256": "eae14ce209e6972a20f7fa6545ba08af4b0719c1bd40e0e5903086f5300b97a2",
+      "authentication": "Explicit DSM credentials from the environment and --url",
+      "previousState": "Ovis absent; dry-run planned only a fresh Ovis install",
+      "storage": "New dedicated Ovis shared folder, verified before installation",
+      "parameters": {
+        "data": "Ovis",
+        "data_subpath": "",
+        "pkgwizard_port_gateway_https": 27317
+      },
+      "installStartOpen": "Passed: fresh install, DSM running status, administrator Package Center Open HTTP 200, authenticated Ovis and herdr ready",
+      "appVersion": "0.5.13",
+      "screenshot": {
+        "name": "Ovis-0.5.13-0001-admin-open.png",
+        "sha256": "64cc647f77bb51f014a5fa79c482d4035be9c4a15fab02cb04285cbc117b6c8e"
+      },
+      "finalStatus": "Ovis 0.5.13-0001 installed and running after the administrator smoke; left installed",
+      "cliInitialRejection": "DSM 4540 before installation; Ovis preinst required the explicit data_subpath field for a folder-picker fresh install",
+      "legacyWizardOnHardware": "Not run"
     }
   },
   "knownIssues": [
