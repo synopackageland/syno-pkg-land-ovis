@@ -4,9 +4,9 @@
   "version": "0.5.13-0001",
   "upstream": "v0.5.13",
   "upstreamCommit": "c7c3fe2cd7fcb7c715592149b6bdd0857e920a80",
-  "cli": "0.54.17",
-  "sdk": "0.53.26",
-  "sdkChanged": false,
+  "cli": "0.54.18",
+  "sdk": "0.53.72",
+  "sdkChanged": true,
   "templates": "0.44.2",
   "goToolchain": "go1.26.10",
   "bun": "1.4.4",
@@ -20,13 +20,13 @@
   "artifacts": [
     {
       "name": "Ovis-0.5.13-0001-x86_64.spk",
-      "sha256": "7b1bbcd99544c6df5a62467d9ddbabed2536c3826240ff80bdf482de5a1d44a5",
-      "size": 31281664
+      "sha256": "eae14ce209e6972a20f7fa6545ba08af4b0719c1bd40e0e5903086f5300b97a2",
+      "size": 31463936
     },
     {
       "name": "Ovis-0.5.13-0001-aarch64.spk",
-      "sha256": "2ce184f4fc1d0c145839dfa012417e3750b67a71dbc19f086fb2648f358f833e",
-      "size": 28547072
+      "sha256": "0a9ebdf28cf2fb8a3448d7f9d50d37bbdf69da977be5d5d292fa04f00d049c6b",
+      "size": 28718592
     }
   ],
   "fix": "The install wizard on DSM before 7.2.2 displays shared-folder names and a message when the list is empty or unavailable",
@@ -42,21 +42,25 @@
         "findings": [],
         "dsmOk": true,
         "baseline": "Ovis-0.5.4-0001-x86_64.spk",
-        "approvalReport": "required"
+        "approvalReport": "unknown",
+        "permissions": "unknown",
+        "resourceChanges": []
       },
       "aarch64": {
         "passed": true,
         "findings": [],
         "dsmOk": true,
         "baseline": "Ovis-0.5.4-0001-aarch64.spk",
-        "approvalReport": "required"
+        "approvalReport": "unknown",
+        "permissions": "unknown",
+        "resourceChanges": []
       }
     },
     "legacyWizard": "Verified the name binding, escaped item template and empty-list message and the dynamic native chooser branch in nine locales in each decoded SPK",
     "tests": {
-      "folderPickerManifestAndAdminOnly": "8 passed",
-      "goBuild": "passed",
-      "goVet": "passed",
+      "folderPickerManifestAndAdminOnly": "10 passed against the new manifest and both new SPKs",
+      "goBuild": "passed on the unchanged adapter in the prior build",
+      "goVet": "passed on the unchanged adapter in the prior build",
       "upstreamSuites": "not run",
       "ctl": "not applicable"
     },
@@ -81,11 +85,11 @@
     "nasInstalls": {
       "status": "blocked",
       "target": "DSM 7.4.1-90080, x86_64",
-      "originalPackage": "Ovis 0.5.1-0004 running at the last successful readback",
-      "installPlan": "Upgrade Ovis 0.5.1-0004 to 0.5.13-0001 with the existing data",
-      "blocker": "DSM API preflight timed out on both attempts (180 and 300 second request budgets), before the package upload. Browser administrator sign-in timed out and the alternate test device rejected administrator login (DSM error 400)",
+      "plannedSmoke": "Upgrade only Ovis with the new SPK, keep existing data, verify startup and administrator Open",
+      "blocker": "The actual install request returned HOST_TIMEOUT during DSM connection preflight with a 300-second request budget, before the SPK upload. There is no pending CLI install operation. Both earlier read-only connection checks timed out",
       "installStartOpen": "Not verified",
-      "legacyWizardOnHardware": "Not run"
+      "legacyWizardOnHardware": "Not run",
+      "dryRun": "Verified the new x86_64 SPK plans a single upgrade of the stopped Ovis package"
     }
   },
   "knownIssues": [
@@ -93,8 +97,8 @@
     "npm audit flags the pre-existing tar 7.5.22 build dependency. It is outside the SPK runtime"
   ],
   "approvalRetention": {
-    "status": "CLI comparison inconclusive",
-    "evidence": "CLI 0.54.17 reports four removed resource registrations even when an SPK is compared with itself",
+    "status": "unknown",
+    "evidence": "CLI 0.54.18 reports no resource registration changes against either released baseline. Overall approval retention still requires a comparable executor inventory",
     "resourceRegistrationsAndPrivilegeFiles": "Byte-identical to the corresponding released SPK on both architectures",
     "resourceFileSha256": "7a7027b95bf93e302425429511dbeef8e086efdead1c1e8652548b8e0a531e88"
   }

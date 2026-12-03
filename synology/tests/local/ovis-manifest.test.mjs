@@ -70,6 +70,6 @@ test('HOME and workspace use the selected folder as the package UID with sudo on
  for (const key of ['cap_drop','cap_add','security_opt','privileged','read_only','tmpfs']) assert.equal(c.services.ovis[key],undefined,key);
  assert.equal(c.services.ovis.environment.HOME,undefined);
  assert.equal(c.services.ovis.environment.OVIS_WORKSPACE,'/data/workspace');
- assert.equal(m.compose.sdk,'0.53.26');assert.equal(m.identity_gateway.sdk,'0.53.26');
+ assert.equal(m.compose.sdk,'0.53.72');assert.equal(m.identity_gateway.sdk,'0.53.72');
  assert.doesNotMatch(manifest+compose,/container-root|DAC_OVERRIDE|CHOWN|\/old|ovis_data/);
 });
