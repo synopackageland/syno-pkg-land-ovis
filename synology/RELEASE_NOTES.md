@@ -1,3 +1,9 @@
+# Ovis 0.5.13-0001
+
+Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls
+
+The runtime includes Bun 1.4.4, herdr 0.9.3 and remote bundle protocol 57. The package uses SDK 0.53.26 and CLI 0.54.17.
+
 # Ovis 0.5.4-0001
 
 Update to upstream Ovis 0.5.4 (from 0.5.1): an agent inbox that lists every

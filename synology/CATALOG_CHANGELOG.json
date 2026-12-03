@@ -1,11 +1,11 @@
 {
-  "en": "Update to upstream Ovis 0.5.4: agent inbox, explained settings and a compiled server for remote PCs",
-  "zh-TW": "更新至上游 Ovis 0.5.4：代理程式收件匣、設定說明與遠端電腦的編譯版伺服器",
-  "zh-CN": "更新至上游 Ovis 0.5.4：智能体收件箱、设置说明与远程电脑的编译版服务器",
-  "ja": "上流の Ovis 0.5.4 に更新：エージェントの受信トレイ、設定の説明、リモート PC 向けのコンパイル済みサーバー",
-  "ko": "업스트림 Ovis 0.5.4로 업데이트: 에이전트 받은편지함, 설정 설명, 원격 PC용 컴파일된 서버",
-  "de": "Update auf Upstream-Ovis 0.5.4: Agenten-Posteingang, erklärte Einstellungen und ein kompilierter Server für Remote-PCs",
-  "fr": "Mise à jour vers Ovis 0.5.4 en amont : boîte de réception des agents, réglages expliqués et serveur compilé pour les PC distants",
-  "es": "Actualización a Ovis 0.5.4 de origen: bandeja de agentes, ajustes explicados y servidor compilado para PC remotos",
-  "it": "Aggiornamento a Ovis 0.5.4 upstream: posta in arrivo degli agenti, impostazioni spiegate e server compilato per i PC remoti"
+  "en": "Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls",
+  "zh-TW": "修正 DSM 7.2.2 之前版本的安裝精靈無法選擇共用資料夾的問題，並更新至 Ovis 0.5.13，改善聊天與終端機操作",
+  "zh-CN": "修复 DSM 7.2.2 之前版本的安装向导无法选择共享文件夹的问题，并更新至 Ovis 0.5.13，改进聊天和终端操作",
+  "ja": "DSM 7.2.2 より前のインストールウィザードで共有フォルダーを選べない問題を修正し、チャットとターミナルの操作が改善された Ovis 0.5.13 に更新",
+  "ko": "DSM 7.2.2 이전 버전의 설치 마법사에서 공유 폴더를 선택할 수 없는 문제를 수정하고 채팅 및 터미널 조작이 개선된 Ovis 0.5.13으로 업데이트",
+  "de": "Behebt die Auswahl freigegebener Ordner im Installationsassistenten vor DSM 7.2.2 und aktualisiert auf Ovis 0.5.13 mit verbesserter Chat- und Terminalbedienung",
+  "fr": "Corrige la sélection des dossiers partagés dans l’assistant d’installation avant DSM 7.2.2 et met à jour Ovis vers la version 0.5.13, avec des commandes de chat et de terminal améliorées",
+  "es": "Corrige la selección de carpetas compartidas en el asistente de instalación anterior a DSM 7.2.2 y actualiza Ovis a la versión 0.5.13 con mejoras en los controles del chat y del terminal",
+  "it": "Corregge la selezione delle cartelle condivise nella procedura guidata di installazione prima di DSM 7.2.2 e aggiorna Ovis alla versione 0.5.13 con controlli della chat e del terminale migliorati"
 }

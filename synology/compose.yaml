@@ -1,6 +1,6 @@
 services:
   ovis:
-    image: ghcr.io/synopackageland/syno-pkg-land-ovis-runtime:0.5.4-0001@sha256:67c4675009175b8f0b8ee6809795f9b2dac14e45fdadb4647808053eb733e427
+    image: ghcr.io/synopackageland/syno-pkg-land-ovis-runtime:0.5.13-0001@sha256:470799fc5bc8a2f55a55df75ca019e2dc504b0d0f13d2001fd37cbde4af1b067
     entrypoint: [/usr/bin/tini, --, /opt/ovis/ovis-launch]
     environment:
       HOST: '0.0.0.0'

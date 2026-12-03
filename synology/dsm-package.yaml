@@ -6,7 +6,7 @@
 schema: 2
 
 package: Ovis
-version: 0.5.4
+version: 0.5.13
 # The build resets to 1 with every upstream release (INFO <upstream>-0001).
 build: 1
 displayname: Ovis

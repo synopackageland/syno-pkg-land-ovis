@@ -1,0 +1,101 @@
+{
+  "package": "Ovis",
+  "previousVersion": "0.5.4-0001",
+  "version": "0.5.13-0001",
+  "upstream": "v0.5.13",
+  "upstreamCommit": "c7c3fe2cd7fcb7c715592149b6bdd0857e920a80",
+  "cli": "0.54.17",
+  "sdk": "0.53.26",
+  "sdkChanged": false,
+  "templates": "0.44.2",
+  "goToolchain": "go1.26.10",
+  "bun": "1.4.4",
+  "herdr": "0.9.3",
+  "remoteBundleProtocol": 57,
+  "architectures": [
+    "x86_64",
+    "aarch64"
+  ],
+  "runtimeImage": "ghcr.io/synopackageland/syno-pkg-land-ovis-runtime:0.5.13-0001@sha256:470799fc5bc8a2f55a55df75ca019e2dc504b0d0f13d2001fd37cbde4af1b067",
+  "artifacts": [
+    {
+      "name": "Ovis-0.5.13-0001-x86_64.spk",
+      "sha256": "7b1bbcd99544c6df5a62467d9ddbabed2536c3826240ff80bdf482de5a1d44a5",
+      "size": 31281664
+    },
+    {
+      "name": "Ovis-0.5.13-0001-aarch64.spk",
+      "sha256": "2ce184f4fc1d0c145839dfa012417e3750b67a71dbc19f086fb2648f358f833e",
+      "size": 28547072
+    }
+  ],
+  "fix": "The install wizard on DSM before 7.2.2 displays shared-folder names and a message when the list is empty or unavailable",
+  "validation": {
+    "check": {
+      "status": "passed",
+      "warnings": []
+    },
+    "build": "passed",
+    "inspect": {
+      "x86_64": {
+        "passed": true,
+        "findings": [],
+        "dsmOk": true,
+        "baseline": "Ovis-0.5.4-0001-x86_64.spk",
+        "approvalReport": "required"
+      },
+      "aarch64": {
+        "passed": true,
+        "findings": [],
+        "dsmOk": true,
+        "baseline": "Ovis-0.5.4-0001-aarch64.spk",
+        "approvalReport": "required"
+      }
+    },
+    "legacyWizard": "Verified the name binding, escaped item template and empty-list message and the dynamic native chooser branch in nine locales in each decoded SPK",
+    "tests": {
+      "folderPickerManifestAndAdminOnly": "8 passed",
+      "goBuild": "passed",
+      "goVet": "passed",
+      "upstreamSuites": "not run",
+      "ctl": "not applicable"
+    },
+    "publicScan": {
+      "status": "passed",
+      "scope": [
+        "synology/",
+        "decoded SPK members"
+      ],
+      "externalDenylist": true,
+      "npmRegistry": "https://registry.npmjs.org/",
+      "sourceFiles": 77,
+      "decodedFiles": 246,
+      "publicDependencyHits": 149,
+      "baselineBridgeHits": 16,
+      "unexplained": 0,
+      "classifiedMatches": [
+        "References to the public herdr dependency",
+        "SDK-generated bridge values present in the corresponding prior SPK members"
+      ]
+    },
+    "nasInstalls": {
+      "status": "blocked",
+      "target": "DSM 7.4.1-90080, x86_64",
+      "originalPackage": "Ovis 0.5.1-0004 running at the last successful readback",
+      "installPlan": "Upgrade Ovis 0.5.1-0004 to 0.5.13-0001 with the existing data",
+      "blocker": "DSM API preflight timed out on both attempts (180 and 300 second request budgets), before the package upload. Browser administrator sign-in timed out and the alternate test device rejected administrator login (DSM error 400)",
+      "installStartOpen": "Not verified",
+      "legacyWizardOnHardware": "Not run"
+    }
+  },
+  "knownIssues": [
+    "On the build host the SDK registry resolver could not reach GHCR directly (HTTP 403). The supported build-time registry mirror supplied the verified manifest and config digests",
+    "npm audit flags the pre-existing tar 7.5.22 build dependency. It is outside the SPK runtime"
+  ],
+  "approvalRetention": {
+    "status": "CLI comparison inconclusive",
+    "evidence": "CLI 0.54.17 reports four removed resource registrations even when an SPK is compared with itself",
+    "resourceRegistrationsAndPrivilegeFiles": "Byte-identical to the corresponding released SPK on both architectures",
+    "resourceFileSha256": "7a7027b95bf93e302425429511dbeef8e086efdead1c1e8652548b8e0a531e88"
+  }
+}
