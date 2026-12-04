@@ -1,11 +1,11 @@
 {
-  "en": "Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls",
-  "zh-TW": "修正 DSM 7.2.2 之前版本的安裝精靈無法選擇共用資料夾的問題，並更新至 Ovis 0.5.13，改善聊天與終端機操作",
-  "zh-CN": "修复 DSM 7.2.2 之前版本的安装向导无法选择共享文件夹的问题，并更新至 Ovis 0.5.13，改进聊天和终端操作",
-  "ja": "DSM 7.2.2 より前のインストールウィザードで共有フォルダーを選べない問題を修正し、チャットとターミナルの操作が改善された Ovis 0.5.13 に更新",
-  "ko": "DSM 7.2.2 이전 버전의 설치 마법사에서 공유 폴더를 선택할 수 없는 문제를 수정하고 채팅 및 터미널 조작이 개선된 Ovis 0.5.13으로 업데이트",
-  "de": "Behebt die Auswahl freigegebener Ordner im Installationsassistenten vor DSM 7.2.2 und aktualisiert auf Ovis 0.5.13 mit verbesserter Chat- und Terminalbedienung",
-  "fr": "Corrige la sélection des dossiers partagés dans l’assistant d’installation avant DSM 7.2.2 et met à jour Ovis vers la version 0.5.13, avec des commandes de chat et de terminal améliorées",
-  "es": "Corrige la selección de carpetas compartidas en el asistente de instalación anterior a DSM 7.2.2 y actualiza Ovis a la versión 0.5.13 con mejoras en los controles del chat y del terminal",
-  "it": "Corregge la selezione delle cartelle condivise nella procedura guidata di installazione prima di DSM 7.2.2 e aggiorna Ovis alla versione 0.5.13 con controlli della chat e del terminale migliorati"
+  "en": "Restore the shared-folder list in the install wizard on DSM versions before 7.2.2",
+  "zh-TW": "修正 DSM 7.2.2 之前版本的安裝精靈未顯示共用資料夾清單的問題",
+  "zh-CN": "修复 DSM 7.2.2 之前版本的安装向导未显示共享文件夹列表的问题",
+  "ja": "DSM 7.2.2 より前のバージョンでインストールウィザードに共有フォルダーの一覧が表示されない問題を修正",
+  "ko": "DSM 7.2.2 이전 버전의 설치 마법사에 공유 폴더 목록이 표시되지 않는 문제 수정",
+  "de": "Stellt die Liste der freigegebenen Ordner im Installationsassistenten unter DSM-Versionen vor 7.2.2 wieder her",
+  "fr": "Rétablit la liste des dossiers partagés dans l’assistant d’installation sur les versions de DSM antérieures à 7.2.2",
+  "es": "Restaura la lista de carpetas compartidas en el asistente de instalación de las versiones de DSM anteriores a 7.2.2",
+  "it": "Ripristina l’elenco delle cartelle condivise nella procedura guidata di installazione sulle versioni di DSM precedenti alla 7.2.2"
 }

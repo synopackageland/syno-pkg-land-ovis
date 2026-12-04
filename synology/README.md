@@ -3,8 +3,8 @@
 This folder packages unmodified [Ovis](https://github.com/devswha/ovis) behind
 DSM administrator sign-in. Upstream files outside `synology/` remain unchanged.
 
-Version 0.5.13-0001 packages unmodified upstream v0.5.13 with SDK 0.53.72
-and CLI 0.54.18. The runtime image supports x86_64 and aarch64 and includes
+Version 0.5.13-0002 packages unmodified upstream v0.5.13 with SDK 0.53.72
+and CLI 0.54.20. The runtime image supports x86_64 and aarch64 and includes
 Bun 1.4.4, herdr 0.9.3 and remote bundle protocol 57. Node 22.23.4 (with npm) and the
 Node PTY fallback retain the immutable previous runtime as their tool layer.
 
