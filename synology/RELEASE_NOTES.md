@@ -1,3 +1,9 @@
+# Ovis 0.5.13-0002
+
+Restore the shared-folder list in the install wizard on DSM versions before 7.2.2
+
+The package uses CLI 0.54.20 and SDK 0.53.72.
+
 # Ovis 0.5.13-0001
 
 Fix shared-folder selection in the install wizard on DSM versions before 7.2.2 and update to Ovis 0.5.13 with improved Chat and terminal controls
